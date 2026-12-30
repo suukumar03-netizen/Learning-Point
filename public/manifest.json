@@ -1,0 +1,22 @@
+{
+  "name": "Learning Point - Beacon of Wisdom",
+  "short_name": "Learning Point",
+  "description": "Learning Point Institute - Your gateway to academic excellence. Download notes, view schedules, and stay updated.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#14375E",
+  "theme_color": "#14375E",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/images/logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/images/logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
